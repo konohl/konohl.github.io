@@ -132,6 +132,11 @@ nav_order: 4
   .ni3fe-111-card__title + .ni3fe-111-card__row .ni3fe-111-card__value {
     white-space: normal;
   }
+  /* Keep the square nitrogen-site map sharp, and show it about 13% smaller than the ring slot so it clears the text. */
+  .ni3fe-111-card__ring {
+    width: 94px;
+    height: 94px;
+  }
   @media (max-width: 767.98px) {
     .repositories-users {
       align-items: center !important;
@@ -157,6 +162,10 @@ nav_order: 4
       width: 110px;
       height: 110px;
       margin: 6px auto 0;
+    }
+    .ni3fe-111-card__ring {
+      width: 96px;
+      height: 96px;
     }
   }
 </style>
