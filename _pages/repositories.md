@@ -18,7 +18,7 @@ nav_order: 4
   #molecular-clusters {
     margin-top: 2.4rem;
   }
-  #molecular-surfaces {
+  #metal-surfaces {
     margin-top: 2.4rem;
   }
   #github-repositories {
@@ -163,7 +163,7 @@ nav_order: 4
 
 {% if site.data.repositories.github_users %}
 
-## Awaruite-style clusters
+## Metal clusters
 
 <div class="repositories repositories-users d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
   {% include repository/fe4ni9_card.liquid %}
@@ -181,7 +181,7 @@ nav_order: 4
   {% include repository/oh_h2o_26_card.liquid %}
 </div>
 
-## Molecular surfaces
+## Metal surfaces
 
 <div class="repositories repositories-users repositories-users-molecular d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
   {% include repository/ni3fe_111_card.liquid %}
