@@ -128,24 +128,9 @@ nav_order: 4
   html[data-theme="dark"] .fe4ni9-card__value a, html[data-theme="dark"] .fe3ni10-card__value a, html[data-theme="dark"] .fe13-card__value a, html[data-theme="dark"] .ni13-card__value a, html[data-theme="dark"] .fe5ni8-card__value a, html[data-theme="dark"] .fe14ni41-card__value a, html[data-theme="dark"] .so2-13-card__value a, html[data-theme="dark"] .oh-h2o-26-card__value a, html[data-theme="dark"] .ni3fe-111-card__value a {
     color: inherit;
   }
-  /* The preliminary Ni3Fe(111) 2x2 card is the only card in its row and its energy values are long,
-     so it spans the full row; otherwise the ring thumbnail would cover the values. */
-  @media (min-width: 768px) {
-    .repo.repo-ni3fe-111 {
-      flex: 1 1 100%;
-      width: 100%;
-      max-width: 100%;
-    }
-    .ni3fe-111-card {
-      aspect-ratio: auto;
-      height: auto;
-      padding: 12px 16px 12px 16px;
-    }
-    .ni3fe-111-card__ring {
-      width: 150px;
-      height: 150px;
-      margin-left: 16px;
-    }
+  /* Match the (SO2)13 card: let the Method value wrap so it stays clear of the ring. */
+  .ni3fe-111-card__title + .ni3fe-111-card__row .ni3fe-111-card__value {
+    white-space: normal;
   }
   @media (max-width: 767.98px) {
     .repositories-users {
