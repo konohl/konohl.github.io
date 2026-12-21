@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /repositories/
-title: Repositories
+title: repositories
 description: Molecular cluster structures and energies from our ongoing research, openly available.
 nav: true
 nav_order: 4
