@@ -5,6 +5,7 @@ description: "Undergraduate course on the physical and chemical principles that 
 number: EASC2401
 term: Second semester
 year: Undergraduate
+listing_order: 1
 instructor: Kono H. Lemke
 course_id: easc2401
 schedule:

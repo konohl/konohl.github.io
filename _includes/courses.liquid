@@ -2,7 +2,7 @@
   <div class="courses">
     {% assign group_names = "Undergraduate,Graduate,Common Core" | split: "," %}
     {% for group_name in group_names %}
-      {% assign year_courses = site.teachings | where: "year", group_name %}
+      {% assign year_courses = site.teachings | where: "year", group_name | sort: "listing_order" %}
       {% if year_courses.size > 0 %}
         <h2 class="year">{{ group_name }}</h2>
         <div class="course-list">

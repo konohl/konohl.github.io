@@ -1,10 +1,11 @@
 ---
 layout: course
 title: Science of WMD Systems
-description: "Common Core course on nuclear, chemical, and biological weapons: their scientific basis, historical development, deterrent and environmental legacy, and the risks posed by proliferation networks and non-state actors. Students examine strategic, political, and ethical dimensions of WMD programmes, non-proliferation treaties and monitoring technology, and the question of whether complete disarmament is feasible or desirable."
+description: "Undergraduate course on nuclear, chemical, and biological weapons: their scientific basis, historical development, deterrent and environmental legacy, and the risks posed by proliferation networks and non-state actors. Students examine strategic, political, and ethical dimensions of WMD programmes, non-proliferation treaties and monitoring technology. It is also in the core pool for all university undergraduates."
 number: CCGL9033
 term: Second semester
-year: Common Core
+year: Undergraduate
+listing_order: 2
 instructor: Kono H. Lemke
 time: Wednesdays
 course_id: ccgl9033

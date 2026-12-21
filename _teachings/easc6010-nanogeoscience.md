@@ -1,10 +1,11 @@
 ---
 layout: course
 title: Nanogeoscience
-description: "Postgraduate elective on nanomaterial properties and nano-scale processes in solids, fluids and droplets, vapors, and reacting interfaces, with emphasis on Earth and environmental systems. The course covers size- and shape-dependent thermodynamics and phase behavior, experimental and spectroscopic methods for nano-materials, and applications from chemical weathering and atmospheric nanoparticles to early-Earth chemistry and the origins of life."
+description: "Core course in the Earth sciences graduate curriculum on nanomaterial properties and nano-scale processes in solids, fluids and droplets, vapors, and reacting interfaces, with emphasis on Earth and environmental systems. The course covers size- and shape-dependent thermodynamics and phase behavior, experimental and spectroscopic methods for nano-materials, and applications from chemical weathering and atmospheric nanoparticles to early-Earth chemistry and the origins of life."
 number: EASC6010
 term: Second semester
 year: Graduate
+listing_order: 1
 instructor: Kono H. Lemke
 course_id: easc6010
 schedule:

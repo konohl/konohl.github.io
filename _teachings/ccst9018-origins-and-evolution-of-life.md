@@ -1,10 +1,11 @@
 ---
 layout: course
 title: The Origins and Evolution of Life
-description: "Common Core course in astrobiology on how life emerged on early Earth and how it might arise elsewhere. Topics include the roles of liquid water, atmospheric gases, and mineral interfaces in prebiotic chemistry; habitable zones and exoplanets; alternative biochemistries; and the scientific and societal implications of searching for life beyond Earth, including interplanetary and interstellar exploration."
+description: "Undergraduate course in astrobiology on how life emerged on early Earth and how it might arise elsewhere. Topics include liquid water, atmospheric gases, and mineral interfaces in prebiotic chemistry; habitable zones and exoplanets; alternative biochemistries; and the search for life beyond Earth. It is also in the core pool for all university undergraduates."
 number: CCST9018
 term: Second semester
-year: Common Core
+year: Undergraduate
+listing_order: 3
 instructor: Kono H. Lemke
 time: Wednesdays
 course_id: ccst9018
