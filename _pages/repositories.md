@@ -195,6 +195,7 @@ nav_order: 4
 <div class="repositories repositories-users repositories-users-molecular d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
   {% include repository/ni3fe_111_card.liquid %}
   {% include repository/ni3fe_100_card.liquid %}
+  {% include repository/ni3fe_110_card.liquid %}
 </div>
 
 {% endif %}
